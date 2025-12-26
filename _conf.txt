@@ -1,0 +1,13 @@
+CC = /mingw64/bin/x86_64-w64-mingw32-gcc -Wall  -Wno-pointer-sign -Wno-int-to-pointer-cast -Wno-pointer-to-int-cast -Wno-misleading-indentation -Wno-stringop-truncation -Wformat-truncation=0 -Wformat-overflow=0 -Wno-deprecated-declarations
+EXEEXT = .exe
+MT_VERSION=キモ指マンペイント 3.50
+MT_DATE=2020-12-31
+MT_PREFIX="/c/Program Files/mtPaint"
+MT_DATAROOT="/c/Program Files/mtPaint/share"
+MT_LANG_DEST="/c/Program Files/mtPaint/bin/locale"
+MT_MAN_DEST="/c/Program Files/mtPaint/share/man"
+LDFLAG =    -lgif -lopenjp2 -lwebp -ltiff -ljpeg -LC:/msys64/mingw64/bin/../lib -lfreetype -liconv -llcms2 -lpng -lz -lm -LC:/msys64/mingw64/bin/../lib -lgtk-win32-2.0 -lgdk-win32-2.0 -limm32 -lshell32 -lole32 -Wl,-luuid -lpangocairo-1.0 -lpangowin32-1.0 -lpango-1.0 -lgdi32 -lmsimg32 -latk-1.0 -lcairo -lharfbuzz -lgdk_pixbuf-2.0 -lgio-2.0 -lgobject-2.0 -lgthread-2.0 -lglib-2.0 -lintl -mwindows -s -L/mingw64/lib
+CFLAG =  -DU_GIF -DU_JP2=2 -DU_WEBP -DU_TIFF -DU_JPEG -DU_FREETYPE -DU_LCMS=2 -DU_THREADS -DU_FPICK_MTPAINT -DU_CPICK_MTPAINT -DMT_VERSION='"キモ指マンペイント 3.50"'  -IC:/msys64/mingw64/bin/../include/openjpeg-2.5 -IC:/msys64/mingw64/bin/../include/freetype2 -IC:/msys64/mingw64/bin/../include -IC:/msys64/mingw64/bin/../include/libpng16 -IC:/msys64/mingw64/bin/../include/harfbuzz -IC:/msys64/mingw64/bin/../include/glib-2.0 -IC:/msys64/mingw64/bin/../lib/glib-2.0/include -IC:/msys64/mingw64/bin/../include/gtk-2.0 -mms-bitfields -IC:/msys64/mingw64/bin/../lib/gtk-2.0/include -IC:/msys64/mingw64/bin/../include/pango-1.0 -IC:/msys64/mingw64/bin/../include/fribidi -IC:/msys64/mingw64/bin/../include -IC:/msys64/mingw64/bin/../include/harfbuzz -IC:/msys64/mingw64/bin/../include/atk-1.0 -IC:/msys64/mingw64/bin/../include/cairo -IC:/msys64/mingw64/bin/../include/freetype2 -IC:/msys64/mingw64/bin/../include/pixman-1 -IC:/msys64/mingw64/bin/../include/gdk-pixbuf-2.0 -IC:/msys64/mingw64/bin/../include/libpng16 -IC:/msys64/mingw64/bin/../include/webp -DLIBDEFLATE_DLL -IC:/msys64/mingw64/bin/../include/glib-2.0 -IC:/msys64/mingw64/bin/../lib/glib-2.0/include -I/mingw64/include -mms-bitfields -O2  -fcommon
+subdirs = src
+BIN_INSTALL="/c/Program Files/mtPaint/bin"
+SET_RANDSEED = -frandom-seed=$*
